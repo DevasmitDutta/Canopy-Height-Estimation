@@ -1,3 +1,5 @@
 version https://git-lfs.github.com/spec/v1
 oid sha256:42db025546d728298b475e4ae4eb9d41e231863cb4ab9df3e68ea999de3ca685
 size 134
+*.tif
+*.csv
